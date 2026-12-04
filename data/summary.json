@@ -1,0 +1,243 @@
+{
+  "updated_at": "2026-12-03T14:34:00Z",
+  "snapshot_checked_at": "2026-12-03T14:34:00Z",
+  "coverage": "India · selected private aerospace and space startups",
+  "snapshot_note": "Initial source-checked snapshot; opening status must be reconfirmed on the employer source. A missing publisher date is not treated as a new posting.",
+  "metrics": {
+    "active_roles": 74,
+    "new_today": 0,
+    "companies": 10,
+    "tracked_companies": 10,
+    "successful_source_calls": 0,
+    "source_errors": 0
+  },
+  "categories": [
+    {
+      "name": "Avionics & Embedded Systems",
+      "count": 20
+    },
+    {
+      "name": "Manufacturing, Integration & Test",
+      "count": 14
+    },
+    {
+      "name": "Structures & Materials",
+      "count": 13
+    },
+    {
+      "name": "Autonomy & Aerospace Software",
+      "count": 10
+    },
+    {
+      "name": "Propulsion & Power",
+      "count": 9
+    },
+    {
+      "name": "Spacecraft & Satellite Systems",
+      "count": 8
+    },
+    {
+      "name": "Image Science & Remote Sensing",
+      "count": 6
+    },
+    {
+      "name": "Optics & Payloads",
+      "count": 5
+    },
+    {
+      "name": "Mechanical Design",
+      "count": 4
+    },
+    {
+      "name": "Guidance, Navigation & Control",
+      "count": 4
+    },
+    {
+      "name": "Systems Engineering",
+      "count": 4
+    },
+    {
+      "name": "UAV Operations & Training",
+      "count": 3
+    },
+    {
+      "name": "Program & Mission Management",
+      "count": 3
+    },
+    {
+      "name": "Simulation & Visualisation",
+      "count": 3
+    },
+    {
+      "name": "Mission & Flight Operations",
+      "count": 2
+    },
+    {
+      "name": "Mission Design & Software",
+      "count": 2
+    },
+    {
+      "name": "Thermal & Mechanical",
+      "count": 2
+    },
+    {
+      "name": "Product & Geospatial Software",
+      "count": 1
+    },
+    {
+      "name": "RF & Communications Systems",
+      "count": 1
+    },
+    {
+      "name": "Space Science & Research",
+      "count": 1
+    },
+    {
+      "name": "Communications Systems",
+      "count": 1
+    }
+  ],
+  "top_skills": [
+    {
+      "name": "C++",
+      "count": 5
+    },
+    {
+      "name": "Python",
+      "count": 4
+    },
+    {
+      "name": "embedded software",
+      "count": 4
+    },
+    {
+      "name": "GD&T",
+      "count": 3
+    },
+    {
+      "name": "thermal analysis",
+      "count": 3
+    },
+    {
+      "name": "orbital mechanics",
+      "count": 3
+    },
+    {
+      "name": "electronics design",
+      "count": 3
+    },
+    {
+      "name": "DGPS",
+      "count": 2
+    },
+    {
+      "name": "GIS",
+      "count": 2
+    },
+    {
+      "name": "geospatial data",
+      "count": 2
+    },
+    {
+      "name": "mission design",
+      "count": 2
+    },
+    {
+      "name": "mechanical design",
+      "count": 2
+    }
+  ],
+  "top_regions": [
+    {
+      "name": "Bengaluru, Karnataka",
+      "count": 45
+    },
+    {
+      "name": "Hyderabad, Telangana",
+      "count": 9
+    },
+    {
+      "name": "Navi Mumbai, Maharashtra",
+      "count": 8
+    },
+    {
+      "name": "India · Location not stated",
+      "count": 7
+    },
+    {
+      "name": "Chennai, Tamil Nadu",
+      "count": 3
+    },
+    {
+      "name": "Ahmedabad, Gujarat",
+      "count": 2
+    }
+  ],
+  "top_companies": [
+    {
+      "name": "GalaxEye",
+      "count": 12
+    },
+    {
+      "name": "Pixxel",
+      "count": 12
+    },
+    {
+      "name": "Digantara",
+      "count": 10
+    },
+    {
+      "name": "Manastu Space",
+      "count": 8
+    },
+    {
+      "name": "Skyroot Aerospace",
+      "count": 7
+    },
+    {
+      "name": "XDLINX Space Labs",
+      "count": 7
+    },
+    {
+      "name": "Astrome Technologies",
+      "count": 6
+    },
+    {
+      "name": "SatSure",
+      "count": 5
+    },
+    {
+      "name": "Aereo",
+      "count": 4
+    },
+    {
+      "name": "Agnikul Cosmos",
+      "count": 3
+    }
+  ],
+  "trend": {
+    "note": "Initial baseline only. No hiring trend is claimed until multiple successful daily snapshots have accumulated."
+  },
+  "sources": {
+    "last_run_ok": false,
+    "snapshot_mode": true,
+    "notes": [
+      "Initial employer-source snapshot checked on 03 Dec 2026. GitHub Actions must complete a live collection before the automated refresh status is claimed."
+    ],
+    "official_and_employer_sources": [
+      "Skyroot Zoho Recruit",
+      "Agnikul Careers",
+      "Pixxel Careers",
+      "Digantara Careers",
+      "Aereo Hiring Portal",
+      "XDLINX Jobs",
+      "GalaxEye Zoho Recruit",
+      "Manastu Space Careers"
+    ],
+    "external_discovery_sources": [
+      "SatSure/Keka-linked role index where public employer-board data is not exposed"
+    ],
+    "linkedin_automation": "disabled"
+  },
+  "methodology": "Ten-company India startup watchlist. Government departments and public-sector undertakings are excluded. Official employer careers pages and public ATS feeds are prioritised. Third-party discovery is labelled; LinkedIn is not scraped. Publisher publication date, first indexed date and source-check date are kept distinct."
+}

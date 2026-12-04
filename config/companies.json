@@ -1,0 +1,114 @@
+{
+  "description": "Transonic's curated India-first aerospace and space startup watchlist. Government departments and public-sector undertakings are deliberately excluded.",
+  "companies": [
+    {
+      "name": "Skyroot Aerospace",
+      "short": "Skyroot",
+      "sector": "Launch vehicles & propulsion",
+      "base": "Hyderabad, Telangana",
+      "careers_url": "https://www.skyroot.in/careers",
+      "portal_url": "https://skyroot.zohorecruit.in/jobs/Careers",
+      "source_mode": "Official careers page / Zoho Recruit",
+      "source_status": "Public roles visible",
+      "description": "Private launch-vehicle developer building the Vikram family of orbital launch vehicles."
+    },
+    {
+      "name": "Agnikul Cosmos",
+      "short": "Agnikul",
+      "sector": "Launch vehicles & propulsion",
+      "base": "Chennai, Tamil Nadu",
+      "careers_url": "https://www.agnikul.in/careers/",
+      "source_mode": "Official careers page",
+      "source_status": "Public roles visible",
+      "description": "Launch-vehicle startup developing Agnibaan and additively manufactured propulsion systems."
+    },
+    {
+      "name": "Pixxel",
+      "short": "Pixxel",
+      "sector": "Earth-observation satellites",
+      "base": "Bengaluru / Ahmedabad",
+      "careers_url": "https://www.pixxel.space/careers",
+      "portal_url": "https://www.pixxel.space/careers",
+      "source_mode": "Official careers page / embedded job board",
+      "source_status": "Public role index visible",
+      "description": "Builds hyperspectral Earth-observation satellites and an analytics platform for planetary intelligence."
+    },
+    {
+      "name": "Digantara",
+      "short": "Digantara",
+      "sector": "Space situational awareness",
+      "base": "Bengaluru, Karnataka",
+      "careers_url": "https://careers.kula.ai/digantara",
+      "portal_url": "https://careers.kula.ai/digantara",
+      "source_mode": "Official careers page / Kula ATS",
+      "source_status": "Public roles and JDs visible",
+      "description": "Space surveillance and intelligence company developing space- and ground-based sensing systems."
+    },
+    {
+      "name": "Aereo",
+      "short": "Aereo",
+      "sector": "UAVs & geospatial intelligence",
+      "base": "Bengaluru, Karnataka",
+      "careers_url": "https://aereo.io/careers/",
+      "portal_url": "https://hire.aereonauts.aereo.io/",
+      "source_mode": "Official employer hiring portal",
+      "source_status": "Public roles and JDs visible",
+      "description": "Builds aerial robotics and geospatial software for infrastructure, mining and industrial operations."
+    },
+    {
+      "name": "Astrome Technologies",
+      "short": "Astrome",
+      "sector": "Wireless, embedded & space systems",
+      "base": "Bengaluru, Karnataka",
+      "careers_url": "https://apply.workable.com/astrome-technologies/",
+      "portal_url": "https://apply.workable.com/astrome-technologies/",
+      "source_mode": "Official Workable ATS",
+      "source_status": "Public roles and JDs visible",
+      "description": "Deep-tech company building high-capacity wireless backhaul and space-domain software and hardware."
+    },
+    {
+      "name": "XDLINX Space Labs",
+      "short": "XDLINX",
+      "sector": "Satellite platforms & subsystems",
+      "base": "Hyderabad, Telangana",
+      "careers_url": "https://xdlinx.space/jobs/",
+      "portal_url": "https://xdlinx.space/jobs/",
+      "source_mode": "Official employer careers page",
+      "source_status": "Public roles and JDs visible",
+      "description": "Develops small-satellite platforms, avionics, propulsion, optical and communications subsystems."
+    },
+    {
+      "name": "SatSure",
+      "short": "SatSure",
+      "sector": "Earth observation & geospatial analytics",
+      "base": "Bengaluru, Karnataka",
+      "careers_url": "https://www.satsure.co/careers/",
+      "portal_url": "https://satsure.keka.com/careers",
+      "source_mode": "Official careers page / Keka ATS; public listing index",
+      "source_status": "Public openings verified via career index",
+      "description": "Uses satellite data, geospatial analytics and AI for decision systems; payload engineering sits within its KaleidEO business."
+    },
+    {
+      "name": "Manastu Space",
+      "short": "Manastu",
+      "sector": "Satellite propulsion & green propellants",
+      "base": "Navi Mumbai, Maharashtra",
+      "careers_url": "https://manastuspace.com/careers",
+      "portal_url": "https://manastuspace.com/careers",
+      "source_mode": "Official employer careers page",
+      "source_status": "Public role descriptions visible",
+      "description": "Space-technology startup developing green propulsion systems for satellites and upper stages of launch vehicles."
+    },
+    {
+      "name": "GalaxEye",
+      "short": "GalaxEye",
+      "sector": "SAR & Earth-observation satellites",
+      "base": "Bengaluru, Karnataka",
+      "careers_url": "https://www.galaxeye.space/job-portal",
+      "portal_url": "https://careers.galaxeye.space/jobs/Careers",
+      "source_mode": "Official careers page / embedded ATS; public role index",
+      "source_status": "Public openings verified via role index",
+      "description": "Builds multi-sensor Earth-observation satellites combining SAR and optical imaging."
+    }
+  ]
+}

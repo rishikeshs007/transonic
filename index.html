@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Transonic tracks engineering and technical openings at selected Indian aerospace and space startups, with job-description summaries and source links.">
+  <meta name="theme-color" content="#f4f3ed">
+  <title>Transonic — Indian Aerospace Careers Intelligence</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Transonic home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="brand-name">transonic<span class="brand-period">.</span></span>
+      </a>
+      <nav class="topnav" aria-label="Main navigation">
+        <a class="active" href="#openings">Openings</a>
+        <a href="#companies">Companies</a>
+        <a href="#signals">Hiring signals</a>
+        <a href="#methodology">Methodology</a>
+      </nav>
+      <div class="topbar-meta"><span class="live-dot"></span><span id="header-update">Snapshot index</span></div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span>INDIA / AEROSPACE & SPACE</span><span class="eyebrow-line"></span><span>CAREERS INTELLIGENCE</span></div>
+          <h1>Find your place<br>in the <em>next frontier.</em></h1>
+          <p class="hero-intro">A focused index of engineering and technical roles across India’s private aerospace and space startups. The openings are real; the signal is in what they ask for.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#openings">Explore openings <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#signals">Read the hiring signals <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="hero-aside" aria-label="Coverage summary">
+          <div class="orbital-graphic" aria-hidden="true">
+            <div class="orbital-ring ring-one"></div>
+            <div class="orbital-ring ring-two"></div>
+            <div class="orbital-ring ring-three"></div>
+            <div class="orbital-core"><span>T/</span><b>IN</b></div>
+            <span class="orbit-label label-a">AEROSPACE</span>
+            <span class="orbit-label label-b">INDIA</span>
+            <span class="orbit-label label-c">STARTUPS</span>
+            <span class="orbit-cross cross-a">+</span><span class="orbit-cross cross-b">+</span>
+          </div>
+          <div class="hero-aside-caption"><span>INDEPENDENT TRACKING</span><span>NO GOVERNMENT / PSU LISTINGS</span></div>
+        </div>
+      </section>
+
+      <section class="metric-strip" aria-label="Index overview">
+        <div class="metric"><strong id="metric-roles">—</strong><span>open roles indexed</span></div>
+        <div class="metric"><strong id="metric-companies">—</strong><span>startups tracked</span></div>
+        <div class="metric"><strong id="metric-functions">—</strong><span>technical disciplines</span></div>
+        <div class="metric metric-update"><strong id="metric-date">—</strong><span>last source check</span></div>
+      </section>
+
+      <section class="company-section" id="companies">
+        <div class="section-heading compact-heading">
+          <div><div class="section-kicker">THE WATCHLIST</div><h2>Companies in focus</h2></div>
+          <p>Ten private Indian aerospace and space companies. No PSUs, departments or government recruitment portals.</p>
+        </div>
+        <div class="company-rail" id="company-rail" aria-label="Filter by company"></div>
+      </section>
+
+      <section class="content-grid" id="openings">
+        <div class="openings-column">
+          <div class="section-heading openings-heading">
+            <div><div class="section-kicker">THE OPPORTUNITY INDEX</div><h2>Recent openings<span class="heading-count" id="visible-count">—</span></h2></div>
+            <div class="heading-note"><span class="live-dot"></span><span>Source-linked listings</span></div>
+          </div>
+
+          <div class="filter-panel">
+            <label class="search-wrap" for="search-input"><span class="search-icon" aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Search roles, skills or companies" autocomplete="off"></label>
+            <div class="filter-controls">
+              <label class="sr-only" for="discipline-filter">Discipline</label>
+              <select id="discipline-filter"><option value="">All disciplines</option></select>
+              <label class="sr-only" for="region-filter">Region</label>
+              <select id="region-filter"><option value="">All regions</option></select>
+              <label class="sr-only" for="company-filter">Company</label>
+              <select id="company-filter"><option value="">All companies</option></select>
+              <button class="clear-button" id="clear-filters" type="button">Clear</button>
+            </div>
+            <div class="filter-bottom">
+              <div class="quick-filters" role="group" aria-label="Quick filters">
+                <button class="quick-filter selected" data-quick="all" type="button">All openings</button>
+                <button class="quick-filter" data-quick="early" type="button">Early career</button>
+                <button class="quick-filter" data-quick="jd" type="button">JD available</button>
+              </div>
+              <label class="sort-control" for="sort-filter"><span>Sort</span><select id="sort-filter"><option value="recent">Publisher date (newest)</option><option value="company">Company A–Z</option><option value="role">Role A–Z</option></select></label>
+            </div>
+          </div>
+
+          <div class="results-caption"><span id="results-description">Showing all indexed openings</span><span id="results-source-note">Undated listings are not presented as newly posted</span></div>
+          <div class="job-list" id="job-list" aria-live="polite">
+            <div class="loading-state">Loading the opportunity index…</div>
+          </div>
+          <div class="empty-state hidden" id="empty-state"><div class="empty-mark">∅</div><h3>No matching openings</h3><p>Try a different company, discipline or search term.</p><button class="button button-secondary" id="reset-empty" type="button">Reset filters</button></div>
+        </div>
+
+        <aside class="insights-column" id="signals">
+          <div class="insight-card index-card">
+            <div class="card-kicker">INDEX READOUT <span>01 / 03</span></div>
+            <h3>Where the roles cluster</h3>
+            <p class="card-deck">Discipline distribution across the current ten-company index.</p>
+            <div class="bar-list" id="discipline-bars"></div>
+            <div class="card-footnote">Counts are listings in this index, not a measure of total industry demand.</div>
+          </div>
+          <div class="insight-card skills-card">
+            <div class="card-kicker">SKILLS IN THE MIX <span>02 / 03</span></div>
+            <h3>What keeps appearing</h3>
+            <p class="card-deck">Skills extracted from the available job text and role metadata.</p>
+            <div class="skill-cloud" id="skill-cloud"></div>
+          </div>
+          <div class="insight-card region-card">
+            <div class="card-kicker">LOCATION MAP <span>03 / 03</span></div>
+            <h3>Where companies are hiring</h3>
+            <div class="region-list" id="region-list"></div>
+            <div class="card-footnote">Location is shown as published. Unspecified locations are not inferred from company headquarters.</div>
+          </div>
+          <div class="signal-note" id="trend-note"><span class="note-mark">i</span><p>Initial baseline. Hiring movement will be shown only after repeated daily snapshots are available.</p></div>
+        </aside>
+      </section>
+
+      <section class="method-section" id="methodology">
+        <div class="method-heading"><div class="section-kicker">HOW TO READ TRANSONIC</div><h2>Useful signal.<br><em>Clear provenance.</em></h2></div>
+        <div class="method-grid">
+          <article><span class="method-index">A</span><h3>Employer source</h3><p>Listings taken from a company careers page or its public applicant-tracking system. The original source remains the authority on availability.</p></article>
+          <article><span class="method-index">B</span><h3>External discovery</h3><p>Some companies distribute openings through job boards. These are labelled separately and link to the source or employer application route where available.</p></article>
+          <article><span class="method-index">C</span><h3>JD transparency</h3><p>Role summaries are condensed from public job information. When the full description is not exposed, Transonic says so instead of filling in the gaps.</p></article>
+        </div>
+        <div class="method-disclaimer" id="snapshot-note">Always confirm the role is still open and review eligibility, location and the full job description on the original posting before applying.</div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-name">transonic<span class="brand-period">.</span></span></a>
+      <p>Tracking the talent signals behind India’s private aerospace industry.</p>
+      <div class="footer-meta"><span>INDIA / 2026</span><a href="https://github.com/" target="_blank" rel="noopener">Open-source index ↗</a></div>
+    </footer>
+  </div>
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,160 @@
+{
+  "collection": {
+    "max_age_days": 120,
+    "bootstrap_max_age_days": 14,
+    "request_timeout_seconds": 25,
+    "history_days": 365,
+    "source_delay_seconds": 0.8
+  },
+  "india_web_sources": [
+    {
+      "company": "Skyroot Aerospace",
+      "source_label": "Skyroot Zoho Recruit",
+      "url": "https://skyroot.zohorecruit.in/jobs/Careers",
+      "parser": "zoho_recruit",
+      "source_type": "official company ATS",
+      "industry": "Aerospace and Launch Vehicles",
+      "country_default": "India",
+      "enabled": true
+    },
+    {
+      "company": "Agnikul Cosmos",
+      "source_label": "Agnikul Careers",
+      "url": "https://www.agnikul.in/careers/",
+      "parser": "role_headings",
+      "source_type": "official company careers page",
+      "industry": "Aerospace and Launch Vehicles",
+      "country_default": "India",
+      "enabled": true
+    },
+    {
+      "company": "Pixxel",
+      "source_label": "Pixxel Careers",
+      "url": "https://www.pixxel.space/careers",
+      "parser": "pixxel",
+      "source_type": "official company careers page",
+      "industry": "Space and Earth Observation",
+      "country_default": "India",
+      "enabled": true
+    },
+    {
+      "company": "Digantara",
+      "source_label": "Digantara Careers",
+      "url": "https://careers.kula.ai/digantara",
+      "parser": "kula_rss",
+      "source_type": "official company ATS · public RSS feed",
+      "industry": "Space and Satellite Systems",
+      "country_default": "India",
+      "enabled": true,
+      "feed_url": "https://careers.kula.ai/digantara/feed"
+    },
+    {
+      "company": "Aereo",
+      "source_label": "Aereo Hiring Portal",
+      "url": "https://hire.aereonauts.aereo.io/",
+      "parser": "aereo",
+      "source_type": "official company ATS",
+      "industry": "UAV and Aerospace",
+      "country_default": "India",
+      "enabled": true
+    },
+    {
+      "company": "XDLINX Space Labs",
+      "source_label": "XDLINX Jobs",
+      "url": "https://xdlinx.space/jobs/",
+      "parser": "role_headings",
+      "source_type": "official company careers page",
+      "industry": "Satellite and Aerospace Engineering",
+      "country_default": "India",
+      "enabled": true
+    },
+    {
+      "company": "GalaxEye",
+      "source_label": "GalaxEye Zoho Recruit",
+      "url": "https://careers.galaxeye.space/jobs/Careers",
+      "parser": "zoho_recruit",
+      "source_type": "official company ATS",
+      "industry": "Space and Earth Observation",
+      "country_default": "India",
+      "enabled": true
+    },
+    {
+      "company": "Manastu Space",
+      "source_label": "Manastu Space Careers",
+      "url": "https://manastuspace.com/careers",
+      "parser": "role_headings",
+      "source_type": "official employer careers page",
+      "industry": "Space propulsion and aerospace engineering",
+      "country_default": "India",
+      "location_default": "Navi Mumbai, Maharashtra, India",
+      "enabled": true,
+      "complete_feed": true,
+      "note": "Employer page exposes role objectives, responsibilities and experience requirements. Treat the page as authoritative; no LinkedIn scraping."
+    }
+  ],
+  "direct_sources": [
+    {
+      "company": "Astrome Technologies",
+      "ats": "workable",
+      "account": "astrome-technologies",
+      "url": "https://apply.workable.com/astrome-technologies/",
+      "country_default": "India",
+      "enabled": true,
+      "complete_feed": true,
+      "source_label": "Astrome Workable careers feed",
+      "note": "Uses Workable public account endpoint documented for careers-page integrations."
+    },
+    {
+      "company": "SatSure",
+      "ats": "keka",
+      "account": "satsure",
+      "url": "https://satsure.keka.com/careers",
+      "country_default": "India",
+      "enabled": true,
+      "complete_feed": true,
+      "source_label": "SatSure Keka public careers feed",
+      "note": "Uses the public Keka careers embed feed if the tenant ID is exposed on the public page."
+    }
+  ],
+  "adzuna": {
+    "enabled": false,
+    "country": "in",
+    "company_search_batch_size": 10,
+    "queries": [
+      "aerospace engineer",
+      "spacecraft engineer",
+      "propulsion engineer",
+      "GNC engineer",
+      "avionics engineer",
+      "UAV engineer",
+      "satellite engineer",
+      "flight dynamics engineer"
+    ]
+  },
+  "india_board_feed": {
+    "enabled": false,
+    "actor_id": "data_daemon/india-jobs-feed",
+    "boards": [
+      "naukri",
+      "foundit",
+      "hirist",
+      "instahyre",
+      "cutshort",
+      "unstop"
+    ],
+    "max_jobs_per_board": 40,
+    "max_cost_per_board_usd": 1.0,
+    "note": "Optional paid third-party discovery. Keep disabled until its current pricing and terms are reviewed."
+  },
+  "third_party_discovery": {
+    "satsure": {
+      "source": "Keka employer careers board / external discovery where required",
+      "automation": "public career page integration; optional board discovery remains disabled",
+      "reason": "If the employer page does not expose complete job data, preserve the external-source label and link to the employer Keka board."
+    },
+    "linkedin": {
+      "automation": "disabled",
+      "reason": "No unauthorised LinkedIn scraping. Use approved API or manually curated links only."
+    }
+  }
+}
